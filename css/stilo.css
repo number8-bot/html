@@ -1,0 +1,42 @@
+body
+{
+    background-color: crimson;
+}
+.padre
+{
+    background-color: orangered;
+} 
+.titulo, .contenido, .pie
+{
+    background-color: blue;
+    margin: 5px;
+    padding: 5px;
+}
+.foto
+{
+    background-color: aqua;
+width:28% ;
+height:100% ;
+padding: 5px;
+}
+.texto
+{
+    background-color: aquamarine;
+    width:100% ;
+    height: 1000%;
+    padding: 10px;
+    margin: 5px;
+}
+.img
+{
+    width:100% ;
+    height: 100%;
+}
+.contenido
+{
+    display: flex;
+}
+.titulo , .pie
+{
+    text-align: center;
+}
